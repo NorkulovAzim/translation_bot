@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lingua Translation</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js?60"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div id="header">
+      <h1 id="greeting">Salom!</h1>
+    </div>
+    <div id="menu">
+      <ul>
+        <li onclick="handleMenu('new_order')">
+          <span class="icon">🆕</span>
+          <div class="text">
+            <strong>Yangi buyurtma</strong>
+            <p>Xizmat tanlang va hujjat yuklang</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+        <li onclick="handleMenu('my_orders')">
+          <span class="icon">📦</span>
+          <div class="text">
+            <strong>Buyurtmalarim</strong>
+            <p>Buyurtma tarixi va holati</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+
+        <li onclick="handleMenu('about')">
+          <span class="icon">ℹ️</span>
+          <div class="text">
+            <strong>Biz haqimizda</strong>
+            <p>Kompaniya haqida ma'lumot</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+        <li onclick="handleMenu('help')">
+          <span class="icon">❓</span>
+          <div class="text">
+            <strong>Yordam</strong>
+            <p>Savollar va qo'llab-quvvatlash</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+        <li onclick="handleMenu('other_services')">
+          <span class="icon">📋</span>
+          <div class="text">
+            <strong>Boshqa xizmatlar</strong>
+            <p>Qo‘shimcha xizmatlarimiz</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+        <li onclick="handleMenu('prices')">
+          <span class="icon">💵</span>
+          <div class="text">
+            <strong>Narxlar ro‘yxati</strong>
+            <p>Xizmatlar narxlari</p>
+          </div>
+          <span class="arrow">➡️</span>
+        </li>
+      </ul>
+    </div>
+    <div id="bottom-bar">
+      <button id="send-number">📱 Raqam yuborish</button>
+      <button id="back">Orqaga</button>
+    </div>
+  </body>
+</html>
